@@ -1,0 +1,41 @@
+@media print {
+  .site-header,
+  .site-footer,
+  .search-section,
+  .pagination,
+  .detail-sidebar,
+  .tabs,
+  .hero__photo,
+  .register__aside {
+    display: none !important;
+  }
+
+  body {
+    color: #000;
+    font-size: 11pt;
+  }
+
+  .detail-layout {
+    display: block;
+    padding-block: 0;
+  }
+
+  .accordion__panel {
+    display: block;
+  }
+
+  .accordion__item {
+    border: 0;
+    border-bottom: 1px solid #ccc;
+  }
+
+  .detail-hero__media,
+  .schedule-table {
+    break-inside: avoid;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 9pt;
+  }
+}
