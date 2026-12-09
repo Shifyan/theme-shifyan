@@ -26,15 +26,29 @@ tema mengikuti dokumen tersebut.
 
 ## Instalasi
 
-1. Salin folder `theme/` ke `wp-content/themes/fresh-consultant`.
-2. Aktifkan tema di Appearance > Themes.
-3. Buka Settings > Permalinks dan simpan jika halaman pelatihan menghasilkan 404.
+Tema bisa dipasang lewat ZIP atau dengan menyalin foldernya langsung.
 
-Saat tema diaktifkan, `inc/demo-content.php` membuat konten awal jika belum ada:
-10 pelatihan contoh (5 sertifikasi dan 5 non sertifikasi), taksonomi, halaman
-Beranda sebagai front page, halaman Pendaftaran, dan menu utama. Saya memakai
-data ini untuk memastikan tema langsung bisa dilihat, lalu menggantinya dengan
-konten asli sebelum situs dipakai.
+### Lewat ZIP
+
+1. Kompres folder tema menjadi ZIP. Pastikan `style.css` berada di dalam folder di ZIP, bukan di root ZIP.
+2. Di WordPress, buka Appearance > Themes > Add New > Upload Theme, pilih ZIP, lalu Install Now.
+3. Aktifkan tema.
+
+Folder teratas di dalam ZIP akan menjadi nama folder tema di WordPress.
+
+### Lewat copy folder
+
+1. Salin folder tema apa adanya ke `wp-content/themes/`.
+2. Aktifkan tema di Appearance > Themes.
+
+### Setelah aktivasi
+
+- Buka Settings > Permalinks dan simpan jika halaman pelatihan menghasilkan 404.
+- `inc/demo-content.php` membuat konten awal jika belum ada: 10 pelatihan contoh
+  (5 sertifikasi dan 5 non sertifikasi), taksonomi, halaman Beranda sebagai front
+  page, halaman Pendaftaran, dan menu utama. Saya memakai data ini untuk
+  memastikan tema langsung bisa dilihat, lalu menggantinya dengan konten asli
+  sebelum situs dipakai.
 
 ## Mengatur konten
 
